@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.vercel/
+.env*
+.DS_Store
+art/blender/out/
+art/blender/church.json

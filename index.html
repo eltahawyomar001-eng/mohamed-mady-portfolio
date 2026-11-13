@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="de" data-lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohamed Mady · Architektur, Kulturerbe, Visualisierung</title>
+<meta name="description" content="Portfolio von Mohamed Mady, M.A. Architektur und Kulturerbe aus Oberhausen: Genehmigungsplanung, Bauüberwachung, Bauen im Bestand und 3D-Visualisierung.">
+<meta name="author" content="Mohamed Mady">
+<meta name="theme-color" content="#0e1013">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mohamed Mady · Architektur, Kulturerbe, Visualisierung">
+<meta property="og:description" content="Vom Trümmerfeld zum Dachstuhl: ein Portfolio, das sich Stein für Stein aufbaut.">
+<meta property="og:image" content="https://mohamed-mady.vercel.app/og.jpg">
+<meta property="og:url" content="https://mohamed-mady.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mohamed-mady.vercel.app/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mohamed Mady","jobTitle":"M.A. Architektur und Kulturerbe","address":{"@type":"PostalAddress","addressLocality":"Oberhausen","addressCountry":"DE"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Hochschule Anhalt"},{"@type":"CollegeOrUniversity","name":"Obour Institutes"}],"knowsLanguage":["de","en","ar"],"url":"https://mohamed-mady.vercel.app/"}
+</script>
+<link rel="stylesheet" href="/src/css/main.css">
+</head>
+<body>
+<a class="skip" href="#modell"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
+
+<div class="loader" aria-hidden="true">
+  <svg class="mono mono--draw" viewBox="-12 -22 536 514"><path d="M32 462 L32 12 L208 12 C318.457 12 408 112.736 408 237 C408 361.264 318.457 462 208 462 Z"/><path d="M32 12 L250 264 L470 12 L470 462"/><path d="M250 264 L250 457"/><path d="M32 144 L146 144"/></svg>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="Mohamed Mady, zum Anfang">
+    <svg class="mono" viewBox="-12 -22 536 514" aria-hidden="true"><path d="M32 462 L32 12 L208 12 C318.457 12 408 112.736 408 237 C408 361.264 318.457 462 208 462 Z"/><path d="M32 12 L250 264 L470 12 L470 462"/><path d="M250 264 L250 457"/><path d="M32 144 L146 144"/></svg>
+    <span>Mohamed Mady</span>
+  </a>
+  <nav class="nav" aria-label="Hauptnavigation">
+    <a href="#modell"><span lang="de">Modell</span><span lang="en">Model</span></a>
+    <a href="#projekte"><span lang="de">Projekte</span><span lang="en">Projects</span></a>
+    <a href="#mappe"><span lang="de">Mappe</span><span lang="en">Book</span></a>
+    <a href="#werdegang"><span lang="de">Werdegang</span><span lang="en">Career</span></a>
+    <a href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
+  </nav>
+  <button class="lang" type="button" aria-label="Sprache wechseln / switch language"><span data-l="de">DE</span><span data-l="en">EN</span></button>
+</header>
+
+<main>
+
+<!-- ============ 1. Rekonstruktion: live 3D model, scroll-driven ============ -->
+<section class="stage" id="top" aria-labelledby="hero-title">
+  <div class="stage-pin">
+    <canvas class="gl" aria-hidden="true"></canvas>
+    <img class="stage-fallback" src="/img/church-poster.webp" alt="" width="1920" height="1080">
+
+    <div class="hero-copy">
+      <p class="hero-kicker">M.A. Architektur und Kulturerbe · Oberhausen</p>
+      <h1 id="hero-title" class="hero-name">Mohamed<br>Mady</h1>
+      <p class="hero-lede">
+        <span lang="de">Ich plane Gebäude von der ersten Idee bis zum Bauantrag, kenne die Baustelle aus der Bauüberwachung und habe mich im Master mit dem Wiederaufbau zerstörter Bauten beschäftigt. Scrollen Sie: St. Bartholomäi baut sich aus ihren Trümmern wieder auf.</span>
+        <span lang="en">I plan buildings from the first idea to the planning application, know construction sites from site supervision, and spent my master's on rebuilding destroyed buildings. Scroll: St. Bartholomäi rebuilds itself from its rubble.</span>
+      </p>
+      <p class="hero-cue" aria-hidden="true"><span class="cue-line"></span><span lang="de">Scrollen</span><span lang="en">Scroll</span></p>
+    </div>
+
+    <ol class="steps" aria-label="Bauabschnitte">
+      <li data-at="0"><b><span lang="de">Bestand nach 1945</span><span lang="en">What survived 1945</span></b><span lang="de">Mauerreste und Trümmer. Der Grundriss ist noch lesbar.</span><span lang="en">Wall stumps and rubble. The plan can still be read.</span></li>
+      <li data-at="0.07"><b><span lang="de">Mauerwerk ergänzen</span><span lang="en">Completing the masonry</span></b><span lang="de">Im Modell bleibt der Bestand dunkel, die Ergänzung hell: ablesbar, wie es die Denkmalpflege verlangt.</span><span lang="en">In the model the surviving fabric stays dark and the new stone light, kept legible as conservation practice asks.</span></li>
+      <li data-at="0.32"><b><span lang="de">Pfeiler und Rippengewölbe</span><span lang="en">Piers and rib vaults</span></b><span lang="de">Drei gleich hohe Schiffe, sechs Joche: eine Hallenkirche.</span><span lang="en">Three aisles of equal height, six bays: a hall church.</span></li>
+      <li data-at="0.56"><b><span lang="de">Dachstuhl</span><span lang="en">Roof structure</span></b><span lang="de">Sparren mit Kehlbalken, alle 1,20 m ein Gebinde.</span><span lang="en">Rafters with collar beams, one truss every 1.20 m.</span></li>
+      <li data-at="0.7"><b><span lang="de">Dachdeckung</span><span lang="en">Roofing</span></b><span lang="de">Das verlorene Dach, originalgetreu rekonstruiert.</span><span lang="en">The lost roof, faithfully reconstructed.</span></li>
+      <li data-at="0.9"><b><span lang="de">Licht</span><span lang="en">Light</span></b><span lang="de">Buntglas in den Spitzbogenfenstern.</span><span lang="en">Stained glass in the pointed-arch windows.</span></li>
+    </ol>
+    <p class="model-note"><span lang="de">Webmodell, vereinfacht nach dem Rekonstruktionsentwurf · 15.000 Bauteile, live im Browser</span><span lang="en">Web model, simplified from the reconstruction design · 15,000 parts, live in your browser</span></p>
+
+    <div class="section-copy">
+      <h2><span lang="de">Schnitt durch das Modell</span><span lang="en">Section through the model</span></h2>
+      <p><span lang="de">Ein Schnitt zeigt, wie ein Gebäude trägt. Die Rippen sammeln die Last des Gewölbes und führen sie in die Pfeiler. Außen nehmen die Strebepfeiler den Seitenschub auf. Darüber liegt der Dachstuhl.</span><span lang="en">A section shows how a building carries its load. The ribs gather the weight of the vault and lead it into the piers. Outside, buttresses take the lateral thrust. The roof structure sits on top.</span></p>
+    </div>
+    <div class="labels" aria-hidden="true">
+      <span data-a="dach"><span lang="de">Dachstuhl</span><span lang="en">Roof truss</span></span>
+      <span data-a="rippe"><span lang="de">Rippengewölbe</span><span lang="en">Rib vault</span></span>
+      <span data-a="pfeiler"><span lang="de">Pfeiler</span><span lang="en">Pier</span></span>
+      <span data-a="strebe"><span lang="de">Strebepfeiler</span><span lang="en">Buttress</span></span>
+      <span data-a="fenster"><span lang="de">Spitzbogenfenster</span><span lang="en">Pointed window</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. Explosionszeichnung (Blender, scroll-scrubbed) ============ -->
+<section class="explode" id="modell" aria-labelledby="explode-title">
+  <div class="explode-pin">
+    <div class="explode-copy">
+      <h2 id="explode-title"><span lang="de">Ein Bau in Schichten</span><span lang="en">A building in layers</span></h2>
+      <p><span lang="de">Dasselbe Modell als Explosionszeichnung, gerendert in Blender. So lese ich einen Bestand: Schicht für Schicht, vom Mauerwerk bis zur Deckung.</span><span lang="en">The same model as an exploded drawing, rendered in Blender. This is how I read an existing building: layer by layer, from masonry to roofing.</span></p>
+      <ul class="legend">
+        <li data-at="0"><span lang="de">Mauerwerk, Turm und Strebepfeiler</span><span lang="en">Masonry, tower and buttresses</span></li>
+        <li data-at="0.25"><span lang="de">Rippengewölbe auf Pfeilern</span><span lang="en">Rib vaults on piers</span></li>
+        <li data-at="0.5"><span lang="de">Dachstuhl</span><span lang="en">Roof structure</span></li>
+        <li data-at="0.75"><span lang="de">Dachdeckung</span><span lang="en">Roofing</span></li>
+      </ul>
+    </div>
+    <div class="explode-view">
+      <canvas class="explode-canvas" width="1200" height="900" aria-label="Explosionszeichnung der Kirche" role="img"></canvas>
+      <img class="explode-poster" src="/seq/000-s.webp" alt="" width="640" height="480">
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. Projekte ============ -->
+<section class="projects" id="projekte" aria-labelledby="projekte-title">
+  <header class="sec-head reveal">
+    <h2 id="projekte-title"><span lang="de">Projekte</span><span lang="en">Projects</span></h2>
+    <p><span lang="de">Vier Arbeiten aus Studium und Praxis. Bewegen Sie den Zeiger über ein Bild oder tippen Sie darauf: darunter liegt der Plan.</span><span lang="en">Four pieces of work from study and practice. Move your pointer over an image or tap it: the drawing lies underneath.</span></p>
+  </header>
+
+  <!-- St. Bartholomäi -->
+  <article class="project reveal" id="bartholomaei">
+    <div class="project-media">
+      <figure class="xray" tabindex="0">
+        <img class="xray-img" src="/img/church-ext.webp" srcset="/img/church-ext-720.webp 720w, /img/church-ext.webp 1245w" sizes="(min-width: 900px) 58vw, 100vw" alt="Rendering: rekonstruierte St.-Bartholomäi-Kirche in Zerbst mit steilem Ziegeldach und Spitzbogenfenstern" width="1245" height="1011" loading="lazy">
+        <div class="xray-plan paper"><img src="/img/church-plan.webp" alt="Grundriss der Kirche" loading="lazy" width="1232" height="592"></div>
+        <figcaption><span class="xray-hint"><span lang="de">Bild</span><span lang="en">Image</span> / <span lang="de">Plan</span><span lang="en">Plan</span></span></figcaption>
+      </figure>
+    </div>
+    <div class="project-text">
+      <h3>St. Bartholomäi, Zerbst</h3>
+      <p class="project-type"><span lang="de">Rekonstruktion · Masterstudium Architektur und Kulturerbe, Hochschule Anhalt</span><span lang="en">Reconstruction · Master's in Architecture and Cultural Heritage, Hochschule Anhalt</span></p>
+      <p><span lang="de">Nach den Bombenangriffen des Zweiten Weltkriegs lag die Kirche in Trümmern. Ich habe Außen- und Innenraum neu entworfen, um den historischen Charakter wiederherzustellen. Das verlorene Dach ist originalgetreu rekonstruiert, Authentizität und moderne Bautechnik zusammen gedacht.</span><span lang="en">After the bombing raids of the Second World War the church lay in ruins. I redesigned the exterior and interior to bring back its historic character. The lost roof is faithfully reconstructed, authenticity and modern building techniques thought together.</span></p>
+      <dl class="plankopf">
+        <div><dt><span lang="de">Ort</span><span lang="en">Place</span></dt><dd>Zerbst, Sachsen-Anhalt</dd></div>
+        <div><dt><span lang="de">Typ</span><span lang="en">Type</span></dt><dd><span lang="de">Sakralbau, Bauen im Bestand</span><span lang="en">Church, existing building</span></dd></div>
+        <div class="wide"><dt><span lang="de">Pläne</span><span lang="en">Drawings</span></dt><dd><span lang="de">Lageplan, Grundriss 1. OG, Schnitt A–A, Details: Buntglas, Spitzbogen, Rippengewölbe</span><span lang="en">Site plan, first floor plan, section A–A, details: stained glass, pointed arch, rib vault</span></dd></div>
+      </dl>
+    </div>
+    <div class="strip">
+      <img src="/img/church-int-1-520.webp" alt="Innenraum: Blick durch das Gewölbe zum Altar" loading="lazy" width="520" height="634">
+      <img src="/img/church-int-4-820.webp" alt="Innenraum mit Pfeilern, Kreuz und Treppe zur Empore" loading="lazy" width="820" height="462">
+      <img src="/img/church-int-2-720.webp" alt="Innenraum: Mittelschiff mit Pfeilern" loading="lazy" width="720" height="365">
+      <img src="/img/church-vault-640.webp" alt="Gewölbestudie als weißes Modell" loading="lazy" width="640" height="779">
+    </div>
+    <figure class="drawing reveal">
+      <div class="drawing-sheet paper">
+        <img class="drawing-main" src="/img/church-section-900.webp" srcset="/img/church-section-900.webp 900w, /img/church-section.webp 1600w" sizes="(min-width: 900px) 62vw, 100vw" alt="Schnitt A–A durch die Kirche" loading="lazy" width="1600" height="1057">
+        <div class="details">
+          <figure><img src="/img/detail-glas.webp" alt="" loading="lazy" width="241" height="300"><figcaption><span lang="de">Buntglas</span><span lang="en">Stained glass</span></figcaption></figure>
+          <figure><img src="/img/detail-spitzbogen.webp" alt="" loading="lazy" width="298" height="314"><figcaption><span lang="de">Spitzbogen</span><span lang="en">Pointed arch</span></figcaption></figure>
+          <figure><img src="/img/detail-rippe.webp" alt="" loading="lazy" width="358" height="302"><figcaption><span lang="de">Rippengewölbe</span><span lang="en">Rib vault</span></figcaption></figure>
+        </div>
+      </div>
+      <figcaption class="sheet-caption">Schnitt A–A</figcaption>
+    </figure>
+  </article>
+
+  <!-- Regierungsdienstleistungszentrum -->
+  <article class="project project--flip reveal" id="dienstleistungszentrum">
+    <div class="project-media">
+      <figure class="xray" tabindex="0">
+        <img class="xray-img" src="/img/gov-aerial-2.webp" srcset="/img/gov-aerial-2-820.webp 820w, /img/gov-aerial-2.webp 1438w" sizes="(min-width: 900px) 58vw, 100vw" alt="Rendering: Luftbild des Regierungsdienstleistungszentrums mit runden, verbundenen Baukörpern" width="1438" height="810" loading="lazy">
+        <div class="xray-plan paper"><img src="/img/gov-plan-720.webp" alt="Masterplan des Zentrums" loading="lazy" width="720" height="651"></div>
+        <figcaption><span class="xray-hint"><span lang="de">Bild</span><span lang="en">Image</span> / <span lang="de">Plan</span><span lang="en">Plan</span></span></figcaption>
+      </figure>
+    </div>
+    <div class="project-text">
+      <h3><span lang="de">Regierungs&shy;dienstleistungs&shy;zentrum</span><span lang="en">Government Service Centre</span></h3>
+      <p class="project-type"><span lang="de">Öffentlicher Bau · Ägypten</span><span lang="en">Public building · Egypt</span></p>
+      <p><span lang="de">Ein Haus für alle staatlichen Dienstleistungen: öffentliche Verwaltung, Pass- und Fahrzeugregistrierung, Steuern, Grundstücks- und Postdienste. Intern verbundene Korridore machen die Wege kurz und sparen Zeit. Im Fokus stehen Nutzerfreundlichkeit und Energieeffizienz.</span><span lang="en">One building for every public service: administration, passport and vehicle registration, tax, land registry and postal services. Internally connected corridors keep routes short and save time. The focus is on ease of use and energy efficiency.</span></p>
+      <dl class="plankopf">
+        <div><dt><span lang="de">Ort</span><span lang="en">Place</span></dt><dd><span lang="de">Ägypten</span><span lang="en">Egypt</span></dd></div>
+        <div><dt><span lang="de">Typ</span><span lang="en">Type</span></dt><dd><span lang="de">Verwaltung, Bürgerservice</span><span lang="en">Administration, public service</span></dd></div>
+        <div class="wide"><dt><span lang="de">Pläne</span><span lang="en">Drawings</span></dt><dd><span lang="de">Masterplan, Grundriss 1. OG, Schnitte A–A und B–B</span><span lang="en">Master plan, first floor plan, sections A–A and B–B</span></dd></div>
+      </dl>
+    </div>
+    <div class="strip">
+      <img src="/img/gov-atrium-820.webp" alt="Atrium mit Bäumen, Wasserlauf und Galerien" loading="lazy" width="820" height="462">
+      <img src="/img/gov-aerial-720.webp" alt="Luftbild mit Stadtkulisse" loading="lazy" width="720" height="585">
+      <figure class="paper strip-plan"><img src="/img/gov-plan-og-720.webp" alt="Grundriss 1. Obergeschoss" loading="lazy" width="720" height="653"></figure>
+    </div>
+    <figure class="sections reveal">
+      <div class="paper"><img class="wipe" src="/img/gov-section-a-1200.webp" srcset="/img/gov-section-a-1200.webp 1200w, /img/gov-section-a.webp 2400w" sizes="100vw" alt="Schnitt A–A" loading="lazy" width="1200" height="96"></div>
+      <figcaption>Schnitt A–A</figcaption>
+      <div class="paper"><img class="wipe" src="/img/gov-section-b-1200.webp" srcset="/img/gov-section-b-1200.webp 1200w, /img/gov-section-b.webp 2400w" sizes="100vw" alt="Schnitt B–B" loading="lazy" width="1200" height="104"></div>
+      <figcaption>Schnitt B–B</figcaption>
+    </figure>
+  </article>
+
+  <!-- Hausentwurf -->
+  <article class="project reveal" id="hausentwurf">
+    <div class="project-media">
+      <figure class="xray" tabindex="0">
+        <img class="xray-img" src="/img/house-main-1100.webp" srcset="/img/house-main-1100.webp 1100w, /img/house-main.webp 2000w" sizes="(min-width: 900px) 58vw, 100vw" alt="Rendering: Wohnraum mit großer Sitzlandschaft, rotem Sessel und raumhoher Verglasung" width="2000" height="1125" loading="lazy">
+        <div class="xray-plan paper"><img src="/img/house-plan-620.webp" alt="Grundriss mit Möblierung" loading="lazy" width="620" height="754"></div>
+        <figcaption><span class="xray-hint"><span lang="de">Bild</span><span lang="en">Image</span> / <span lang="de">Plan</span><span lang="en">Plan</span></span></figcaption>
+      </figure>
+    </div>
+    <div class="project-text">
+      <h3><span lang="de">Hausentwurf</span><span lang="en">House design</span></h3>
+      <p class="project-type"><span lang="de">Wohnen · Innenraum</span><span lang="en">Residential · Interior</span></p>
+      <p><span lang="de">Offener Wohn-, Ess- und Kochbereich hinter großen Glasflächen, mit Schlafräumen und Bädern im Grundriss gebündelt. Grundriss und Möblierung, durchgespielt in mehreren Perspektiven.</span><span lang="en">An open living, dining and kitchen area behind large glazing, with bedrooms and bathrooms grouped in the plan. Plan and furniture layout, worked through in several perspectives.</span></p>
+      <dl class="plankopf">
+        <div><dt><span lang="de">Typ</span><span lang="en">Type</span></dt><dd><span lang="de">Wohnhaus, Innenraum</span><span lang="en">House, interior</span></dd></div>
+        <div><dt><span lang="de">Pläne</span><span lang="en">Drawings</span></dt><dd><span lang="de">Grundriss mit Möblierung</span><span lang="en">Furnished floor plan</span></dd></div>
+      </dl>
+    </div>
+    <div class="strip">
+      <img src="/img/house-top-820.webp" alt="Draufsicht auf die Sitzgruppe" loading="lazy" width="820" height="665">
+      <img src="/img/house-1-820.webp" alt="Wohnraum mit Galerie und Küche" loading="lazy" width="820" height="392">
+      <img src="/img/house-2-820.webp" alt="Sitzbereich mit rotem Sessel" loading="lazy" width="820" height="455">
+    </div>
+  </article>
+
+  <!-- Loft -->
+  <article class="project project--flip reveal" id="loft">
+    <div class="project-media">
+      <figure class="xray" tabindex="0">
+        <img class="xray-img" src="/img/loft-main-1000.webp" srcset="/img/loft-main-1000.webp 1000w, /img/loft-main.webp 1895w" sizes="(min-width: 900px) 58vw, 100vw" alt="Rendering: Loft mit Galerie aus Holz, Küche darunter und großen Pflanzen" width="1895" height="1537" loading="lazy">
+        <div class="xray-plan paper"><img src="/img/loft-plan-600.webp" alt="Grundriss des Lofts" loading="lazy" width="600" height="675"></div>
+        <figcaption><span class="xray-hint"><span lang="de">Bild</span><span lang="en">Image</span> / <span lang="de">Plan</span><span lang="en">Plan</span></span></figcaption>
+      </figure>
+    </div>
+    <div class="project-text">
+      <h3><span lang="de">Loft-Wohnzimmer</span><span lang="en">Loft living room</span></h3>
+      <p class="project-type"><span lang="de">Wohnen · Innenraum</span><span lang="en">Residential · Interior</span></p>
+      <p><span lang="de">Doppelte Raumhöhe mit Holzgalerie, die Küche unter der Empore, eine leichte Treppe nach oben und Pflanzen als weiche Raumteiler.</span><span lang="en">Double height with a timber gallery, the kitchen tucked under it, a light stair going up and plants as soft room dividers.</span></p>
+      <dl class="plankopf">
+        <div><dt><span lang="de">Typ</span><span lang="en">Type</span></dt><dd><span lang="de">Loft, Innenraum</span><span lang="en">Loft, interior</span></dd></div>
+        <div><dt><span lang="de">Pläne</span><span lang="en">Drawings</span></dt><dd><span lang="de">Grundriss mit Bemaßung</span><span lang="en">Dimensioned floor plan</span></dd></div>
+      </dl>
+    </div>
+    <div class="strip">
+      <img src="/img/loft-1-760.webp" alt="Loft: Sitzbereich und Küche" loading="lazy" width="760" height="427">
+      <img src="/img/loft-2-760.webp" alt="Loft: Treppe zur Galerie" loading="lazy" width="760" height="427">
+      <img src="/img/loft-wide-1100.webp" alt="Loft: Gesamtansicht" loading="lazy" width="1100" height="620">
+    </div>
+  </article>
+</section>
+
+<!-- ============ 4. Mappe (page flip) ============ -->
+<section class="mappe" id="mappe" aria-labelledby="mappe-title">
+  <header class="sec-head reveal">
+    <h2 id="mappe-title"><span lang="de">Die Mappe</span><span lang="en">The portfolio book</span></h2>
+    <p><span lang="de">Das ganze Portfolio zum Blättern. Ziehen Sie an einer Ecke oder nutzen Sie die Pfeile.</span><span lang="en">The full portfolio to leaf through. Drag a corner or use the arrows.</span></p>
+  </header>
+  <div class="book-wrap">
+    <div class="book" aria-label="Portfolio-Mappe, 19 Doppelseiten"></div>
+  </div>
+  <div class="book-ui">
+    <button type="button" class="book-prev" aria-label="Vorherige Seite">&larr;</button>
+    <span class="book-count" aria-live="polite"></span>
+    <button type="button" class="book-next" aria-label="Nächste Seite">&rarr;</button>
+    <a class="btn btn--ghost" href="/docs/Portfolio_Mohamed_Mady.pdf" download><span lang="de">Portfolio als PDF</span><span lang="en">Portfolio as PDF</span></a>
+  </div>
+</section>
+
+<!-- ============ 5. Werdegang als Bauzeitenplan ============ -->
+<section class="career" id="werdegang" aria-labelledby="werdegang-title">
+  <header class="sec-head reveal">
+    <h2 id="werdegang-title"><span lang="de">Werdegang als Bauzeitenplan</span><span lang="en">Career as a construction schedule</span></h2>
+    <p><span lang="de">Studium, Baustelle, Planung: drei Länder, zwölf Jahre, ein Balkenplan.</span><span lang="en">Study, site, design: three countries, twelve years, one bar chart.</span></p>
+  </header>
+  <div class="gantt reveal" role="table" aria-label="Werdegang"></div>
+  <ul class="gantt-legend" aria-hidden="true">
+    <li class="k-plan"><span lang="de">Planung</span><span lang="en">Design</span></li>
+    <li class="k-bau"><span lang="de">Baustelle und Aufmaß</span><span lang="en">Site and survey</span></li>
+    <li class="k-studium"><span lang="de">Studium</span><span lang="en">Study</span></li>
+    <li class="k-weitere"><span lang="de">Weitere Tätigkeit</span><span lang="en">Other work</span></li>
+  </ul>
+</section>
+
+<!-- ============ 6. Werkzeuge ============ -->
+<section class="tools" aria-labelledby="tools-title">
+  <header class="sec-head reveal">
+    <h2 id="tools-title"><span lang="de">Planlegende</span><span lang="en">Legend</span></h2>
+  </header>
+  <div class="legend-grid reveal">
+    <div><h3>CAD &amp; BIM</h3><p>Allplan, Revit, AutoCAD, ArchiCAD, Civil 3D</p></div>
+    <div><h3><span lang="de">Planung</span><span lang="en">Planning</span></h3><p><span lang="de">HOAI LPH 1 bis 5, Bauantragsunterlagen, Aufmaß und Bestandsaufnahme, Bauüberwachung, Bauen im Bestand</span><span lang="en">HOAI work stages 1 to 5, planning applications, measured surveys, site supervision, work with existing buildings</span></p></div>
+    <div><h3>Visualisierung</h3><p>3ds Max, Corona, Twinmotion, Enscape, D5 Render, Unreal Engine 5, SketchUp, Coohom</p></div>
+    <div><h3><span lang="de">Grafik &amp; Office</span><span lang="en">Graphics &amp; Office</span></h3><p>Photoshop, InDesign, MS Office</p></div>
+    <div><h3><span lang="de">Sprachen</span><span lang="en">Languages</span></h3><p><span lang="de">Deutsch gut (B2), Englisch fließend (C1), Arabisch Muttersprache</span><span lang="en">German good (B2), English fluent (C1), Arabic native</span></p></div>
+    <div><h3><span lang="de">Mobil</span><span lang="en">Mobility</span></h3><p><span lang="de">Führerschein Klasse B, wohnhaft in Oberhausen</span><span lang="en">Driving licence class B, based in Oberhausen</span></p></div>
+  </div>
+</section>
+
+<!-- ============ 7. Kontakt ============ -->
+<section class="contact" id="kontakt" aria-labelledby="kontakt-title">
+  <div class="contact-inner reveal">
+    <img class="portrait" src="/img/portrait.webp" alt="Mohamed Mady" width="520" height="652" loading="lazy">
+    <div>
+      <h2 id="kontakt-title"><span lang="de">Sprechen wir über Ihr nächstes Projekt.</span><span lang="en">Let's talk about your next project.</span></h2>
+      <p class="contact-lede"><span lang="de">Ich arbeite in Oberhausen und im Ruhrgebiet und freue mich über Ihre Nachricht.</span><span lang="en">I work in Oberhausen and the Ruhr area and look forward to hearing from you.</span></p>
+      <p class="contact-links">
+        <a class="btn" data-mail="mohamedmady823|gmail.com" href="#kontakt"><span lang="de">E-Mail schreiben</span><span lang="en">Send an email</span></a>
+        <a class="btn btn--ghost" data-tel="+4917662687783" href="#kontakt">+49 176 6268 7783</a>
+        <a class="btn btn--ghost" href="/docs/Lebenslauf_Mohamed_Mady.pdf" download><span lang="de">Lebenslauf (PDF)</span><span lang="en">CV (PDF, German)</span></a>
+      </p>
+    </div>
+  </div>
+  <footer class="titleblock" aria-label="Plankopf">
+    <div><span>Projekt</span>Portfolio Mohamed Mady</div>
+    <div><span>Verfasser</span>Mohamed Mady, M.A.</div>
+    <div><span>Ort</span>Oberhausen</div>
+    <div><span>Maßstab</span>1:1</div>
+    <div><span>Stand</span>11/2026</div>
+    <div><span>Blatt</span><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></div>
+  </footer>
+</section>
+
+</main>
+<script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

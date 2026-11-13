@@ -1,0 +1,11 @@
+[
+  {"name": "run_command", "arguments": {"command": "file.new", "params": {"name": "MM-Monogramm", "width": 512, "height": 480, "units": "Pixels"}}},
+  {"name": "draw_path", "arguments": {"name": "D", "d": "M32 462 V12 H208 A200 225 0 0 1 208 462 Z", "fill": "none", "stroke": "#1c1b19", "strokeWidth": 18, "join": "miter", "cap": "butt"}},
+  {"name": "draw_path", "arguments": {"name": "M", "d": "M32 12 L250 264 L470 12 V462", "fill": "none", "stroke": "#1c1b19", "strokeWidth": 18, "join": "miter", "cap": "butt"}},
+  {"name": "draw_path", "arguments": {"name": "Mittelstiel", "d": "M250 264 V457", "fill": "none", "stroke": "#1c1b19", "strokeWidth": 18, "cap": "butt"}},
+  {"name": "draw_path", "arguments": {"name": "Riegel", "d": "M32 144 H146", "fill": "none", "stroke": "#1c1b19", "strokeWidth": 18, "cap": "butt"}},
+  {"name": "save_file", "arguments": {"path": "/Users/omarrageh/Mady Stuff/portfolio-website/art/logo/monogramm.vectorcraft"}, "print": 300},
+  {"name": "export", "arguments": {"path": "/Users/omarrageh/Mady Stuff/portfolio-website/art/logo/monogramm.svg", "format": "svg"}, "print": 300},
+  {"name": "export", "arguments": {"path": "/Users/omarrageh/Mady Stuff/portfolio-website/art/logo/monogramm.png", "format": "png", "scale": 1}, "print": 300},
+  {"name": "render_preview", "arguments": {"max_side": 512}, "save_image": "/Users/omarrageh/Mady Stuff/portfolio-website/art/logo/preview.png"}
+]
